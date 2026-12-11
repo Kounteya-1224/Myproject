@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button id="themeBtn">🌙</button>
+    </header>
+
+    <section id="home">
+        <h1>Hello, I'm a Student!</h1>
+        <h2>Welcome to My Portfolio</h2>
+        <p>I am learning Web Development.</p>
+        <a href="#about" class="btn">Explore More</a>
+    </section>
+
+    <section id="about">
+        <h1>About Me</h1>
+        <p>
+            Hello! I am a college student interested in
+            technology, programming and web development.
+            I enjoy learning new things and building websites.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h1>My Skills</h1>
+
+        <div class="cards">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Git and GitHub</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h1>My Projects</h1>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>My personal website.</p>
+            </div>
+
+            <div class="card">
+                <h3>Calculator</h3>
+                <p>A simple calculator project.</p>
+            </div>
+
+            <div class="card">
+                <h3>Student Management</h3>
+                <p>A student information project.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h1>Contact Me</h1>
+
+        <form id="contactForm">
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <textarea id="message"
+                      placeholder="Enter your message"
+                      required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p id="result"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 My Student Portfolio | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
